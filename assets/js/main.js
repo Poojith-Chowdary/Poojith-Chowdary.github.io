@@ -1,6 +1,5 @@
 /* =========================================================
    Minimal JS (no frameworks)
-   - accent toggle (purple / matrix)
    - mobile nav toggle
    - scroll spy
    - reveal on scroll
@@ -14,26 +13,6 @@
   // Year
   const y = $("#year");
   if (y) y.textContent = String(new Date().getFullYear());
-
-  // Accent theme (persisted)
-  const html = document.documentElement;
-  const accentToggle = $("#accentToggle");
-  const savedAccent = localStorage.getItem("accent");
-  if (savedAccent === "matrix" || savedAccent === "purple") {
-    html.setAttribute("data-accent", savedAccent);
-  }
-
-  function cycleAccent() {
-    const current = html.getAttribute("data-accent") || "purple";
-    const next = current === "purple" ? "matrix" : "purple";
-    html.setAttribute("data-accent", next);
-    localStorage.setItem("accent", next);
-    toast(`Accent: ${next === "matrix" ? "Matrix Green" : "Purple"}`);
-  }
-
-  if (accentToggle) {
-    accentToggle.addEventListener("click", cycleAccent);
-  }
 
   // Mobile nav
   const navToggle = $("#navToggle");
@@ -114,7 +93,7 @@
     .map((a) => document.querySelector(a.getAttribute("href")))
     .filter(Boolean);
 
-  if (sections.length) {
+  if (sections.length && "IntersectionObserver" in window) {
     const spy = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -135,7 +114,8 @@
 
   // Reveal on scroll
   const revealEls = $$("[data-reveal]");
-  if (revealEls.length) {
+  if (revealEls.length && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("reveal-enabled");
     const reveal = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -153,10 +133,10 @@
 
   // KPI count-up (numeric values only; non-numeric like "4th" or "AI/ML" are left as-is)
   const kpiValues = $$(".kpi__value");
-  if (kpiValues.length) {
+  if (kpiValues.length && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const animateKpi = (el) => {
       const raw = el.textContent.trim();
-      const match = raw.match(/^(\d+(?:\.\d+)?)(.*)$/);
+      const match = raw.match(/^(\d+(?:\.\d+)?)$/);
       if (!match) return; // not a number we can animate (e.g. "AI/ML")
       const target = parseFloat(match[1]);
       const suffix = match[2] || "";
