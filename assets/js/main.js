@@ -29,7 +29,7 @@
   const LENS_LABELS = {
     ml: "machine learning",
     cv: "computer vision",
-    eng: "software engineering",
+    sys: "applied systems",
   };
   const items = $$("[data-lens][data-skills]:not([data-static])");
   const lensButtons = $$("[data-lens-value]");
