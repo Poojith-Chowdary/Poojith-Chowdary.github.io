@@ -1,83 +1,26 @@
-# Poojith Chowdary Manne — Portfolio (GitHub Pages)
+# Poojith Chowdary Manne: portfolio
 
-This is a **single-page**, matte-translucent “glass” portfolio built with plain **HTML + CSS + JS**.
-It is ready to deploy for free on **GitHub Pages**.
+Static HTML, CSS and JavaScript site for GitHub Pages. No build step and no dependencies. The only external request is Google Fonts (Newsreader and IBM Plex Sans), and the site falls back to Georgia and system fonts without it.
 
-## ✨ Theme
-- Matte translucent / glass panels
-- Black + white base
-- Accent toggle: **Purple** ↔ **Matrix Green** (saved in the browser)
+## Interactive features
+- **Focus filter** in the hero: highlights the roles and projects about machine learning, computer vision or software engineering.
+- **Skill filter**: selecting a skill highlights where it was used and shows how many roles and projects use it. Skills no listed item uses are shown dashed.
+- Both filters are shareable by URL, for example `?focus=cv` or `?skill=python`.
+- **Project details**: each project opens a short write-up (problem, approach, results).
+- **Experience**: each role expands to show what was done.
+- Scroll progress bar, active-section navigation, mobile menu, copy-email button.
 
----
+## Update the live site
+Extract this archive into the local repository, keeping its `.git` folder. From `C:\Portfolio` run `git pull --rebase origin main` before copying the new files, then `git add -A`, `git commit -m "Redesign portfolio"` and `git push`. Delete the old tracked `poojith-portfolio-site.zip` if it remains. GitHub Pages should already use main / root.
 
-## ✅ Quick start (local preview)
-Just open `index.html` in your browser.
+## Local preview
+Run `python -m http.server 8000` in this folder and visit http://localhost:8000.
 
-> Optional: use VS Code “Live Server” extension for a nicer preview.
+## Edit
+- `index.html`: all content. Each role and project has `data-lens` (ml, cv, eng) and `data-skills` attributes that drive the filters. Add a skill key to an item and it appears in the skill count automatically.
+- `assets/css/styles.css`: colors and type are variables at the top.
+- `assets/js/main.js`: filter, dialog, navigation and copy behavior.
+- `assets/Poojith_Chowdary_Resume.pdf`: the downloadable resume. Replace it when your resume changes.
 
----
-
-## 🚀 Deploy for FREE with GitHub Pages
-
-### Option A — User site (recommended)
-Your site will be: `https://<your-username>.github.io`
-
-1. Create a repository named: **`<your-username>.github.io`**
-2. Upload/commit these files to that repository.
-3. GitHub Pages will serve the `main` branch automatically (or you can configure it in Settings → Pages).
-
-### Option B — Project site
-Your site will be: `https://<your-username>.github.io/<repo-name>/`
-
-1. Create any repository name (example: `portfolio`)
-2. Commit/push this code
-3. Go to **Settings → Pages**
-4. Under **Build and deployment**, choose:
-   - Source: **Deploy from a branch**
-   - Branch: **main**
-   - Folder: **/(root)**
-5. Save — GitHub will publish the site.
-
----
-
-## 🛠 Customize
-### 1) Change the default accent
-In `index.html`, change:
-
-```html
-<html lang="en" data-accent="purple">
-```
-
-to:
-
-```html
-<html lang="en" data-accent="matrix">
-```
-
-### 2) Add a profile photo
-1. Put your image here: `assets/img/profile.jpg`
-2. Add an `<img>` inside the hero section (or replace the Highlights card with an image).
-
-### 3) Update content
-Edit `index.html`:
-- Projects
-- Skills
-- About
-- Contact links
-
----
-
-## 🌐 Optional: Custom domain
-You can point a domain you own (like `poojith.dev`) to GitHub Pages.
-
-- Add the domain in **Settings → Pages**
-- Add DNS records at your domain provider (usually a **CNAME**)
-
----
-
-## 📁 Files
-- `index.html` — main page
-- `404.html` — fallback page for GitHub Pages
-- `assets/css/styles.css` — all styling
-- `assets/js/main.js` — small interactions (toggle, copy, reveal, scroll spy)
-- `assets/Poojith_Chowdary_Resume.pdf` — resume download
+## Content notes
+Only figures that appear in the project repositories are shown: 0.9716 AUC-ROC, 95.2% recall, 25 FPS, 96.91% and 86.08% validation accuracy, and 4th of 20 teams. Confirm them before sharing widely.
