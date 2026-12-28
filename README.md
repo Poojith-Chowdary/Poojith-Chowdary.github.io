@@ -3,7 +3,7 @@
 Static HTML, CSS and JavaScript site for GitHub Pages. No build step and no dependencies. The only external request is Google Fonts (Newsreader and IBM Plex Sans), and the site falls back to Georgia and system fonts without it.
 
 ## Interactive features
-- **Focus filter** in the hero: highlights the roles and projects about machine learning, computer vision or software engineering.
+- **Focus filter** in the hero: highlights the roles and projects about machine learning, computer vision or applied systems.
 - **Skill filter**: selecting a skill highlights where it was used and shows how many roles and projects use it. Skills no listed item uses are shown dashed.
 - Both filters are shareable by URL, for example `?focus=cv` or `?skill=python`.
 - **Project details**: each project opens a short write-up (problem, approach, results).
@@ -17,7 +17,7 @@ Extract this archive into the local repository, keeping its `.git` folder. From 
 Run `python -m http.server 8000` in this folder and visit http://localhost:8000.
 
 ## Edit
-- `index.html`: all content. Each role and project has `data-lens` (ml, cv, eng) and `data-skills` attributes that drive the filters. Add a skill key to an item and it appears in the skill count automatically.
+- `index.html`: all content. Each role and project has `data-lens` (ml, cv, sys) and `data-skills` attributes that drive the filters. Add a skill key to an item and it appears in the skill count automatically.
 - `assets/css/styles.css`: colors and type are variables at the top.
 - `assets/js/main.js`: filter, dialog, navigation and copy behavior.
 - `assets/Poojith_Chowdary_Resume.pdf`: the downloadable resume. Replace it when your resume changes.
