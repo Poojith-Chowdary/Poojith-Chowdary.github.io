@@ -1,310 +1,445 @@
 <!DOCTYPE html>
-
-<html data-accent="purple" lang="en">
+<html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Poojith Chowdary Manne • Portfolio</title>
-<meta content="Portfolio of Poojith Chowdary Manne — software engineering experience, computer vision, machine learning and full-stack projects." name="description"/>
-<meta content="dark" name="color-scheme"/>
-<meta content="#0b0b0f" name="theme-color"/>
-<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="assets/css/styles.css?v=2" rel="stylesheet"/>
-<script defer="" src="assets/js/main.js?v=2"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poojith Chowdary Manne · Machine learning and software engineering</title>
+<meta name="description" content="Portfolio of Poojith Chowdary Manne: machine learning, computer vision and full-stack software engineering. M.S. Computer Science at California State University, Chico.">
+<meta property="og:title" content="Poojith Chowdary Manne">
+<meta property="og:description" content="Machine learning, computer vision and software engineering projects, experience and contact details.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#13101c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=3">
+<script defer src="assets/js/main.js?v=3"></script>
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297C5.37.297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z"/></symbol>
+</svg>
+
 <a class="skip-link" href="#main">Skip to content</a>
-<div aria-hidden="true" class="bg">
-<div class="orb orb--a"></div>
-<div class="orb orb--b"></div>
-<div class="orb orb--c"></div>
-<div class="grain"></div>
-</div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
 <header class="header" id="top">
-<div class="header__inner container">
-<a aria-label="Home" class="logo" href="#top">
-<span aria-hidden="true" class="logo__mark">PC</span>
-<span class="logo__text">Poojith</span>
-</a>
-<button aria-controls="siteNav" aria-expanded="false" aria-label="Open menu" class="icon-btn nav-toggle" id="navToggle">
-<svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22">
-<path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
-</svg>
-</button>
-<nav aria-label="Primary" class="nav" id="siteNav">
-<a class="nav__link" href="#about">About</a>
-<a class="nav__link" href="#experience">Experience</a><a class="nav__link" href="#education">Education</a>
-<a class="nav__link" href="#projects">Projects</a>
-<a class="nav__link" href="#skills">Skills</a>
-<a class="nav__link" href="#certifications">Certifications</a>
-<a class="nav__link" href="#contact">Contact</a>
-</nav>
-<div class="header__actions">
-<a class="btn btn--ghost" download="" href="assets/Poojith_Chowdary_Resume.pdf?v=2">
-<span aria-hidden="true" class="btn__icon">
-<svg height="18" viewbox="0 0 24 24" width="18">
-<path d="M12 3v10m0 0l4-4m-4 4l-4-4M5 21h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-</svg>
-</span>
-          Resume
-        </a>
-
-</div>
-</div>
+  <div class="header__inner wrap">
+    <a class="logo" href="#top" aria-label="Poojith Chowdary Manne, home">Poojith Chowdary Manne</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">Menu</button>
+    <nav class="nav" id="siteNav" aria-label="Primary">
+      <a class="nav__link" href="#experience">Experience</a>
+      <a class="nav__link" href="#projects">Projects</a>
+      <a class="nav__link" href="#skills">Skills</a>
+      <a class="nav__link" href="#education">Education</a>
+      <a class="nav__link" href="#contact">Contact</a>
+      <a class="btn btn--small nav__resume" href="assets/Poojith_Chowdary_Resume.pdf?v=3" download>Resume (PDF)</a>
+    </nav>
+  </div>
 </header>
+
 <main id="main">
-<section class="section hero">
-<div class="container hero__grid">
-<div class="hero__content">
-<p class="eyebrow">M.S. Computer Science • California State University, Chico</p>
-<h1 class="hero__title">Poojith Chowdary Manne</h1>
-<p class="hero__subtitle">Software engineer and AI/ML developer building computer vision pipelines, deep learning systems and practical full-stack applications.</p>
-<div class="hero__cta">
-<a class="btn btn--primary" href="#projects">View Projects</a>
-<a class="btn" href="#contact">Contact</a>
-<a class="btn" href="#experience">Experience</a></div>
-<div aria-label="Quick links" class="hero__links">
-<a class="chip" href="mailto:poojithchowdary5500@gmail.com">
-<span aria-hidden="true" class="chip__icon">✉</span>
-              poojithchowdary5500@gmail.com
-            </a>
-<a class="chip" href="https://github.com/Poojith-Chowdary" rel="noreferrer" target="_blank">
-<span aria-hidden="true" class="chip__icon"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M12 .297C5.37 .297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z" fill="currentColor"></path></svg></span>
-              GitHub
-            </a>
-<a class="chip" href="https://www.linkedin.com/in/manne-poojith-chowdary-a99440234/" rel="noreferrer" target="_blank">
-<span aria-hidden="true" class="chip__icon">in</span>
-              LinkedIn
-            </a>
-</div>
-</div>
-<aside aria-label="Highlights" class="card hero__card">
-<h2 class="card__title">Highlights</h2>
-<div class="kpi-grid">
-<div class="kpi">
-<div class="kpi__value">3.91</div>
-<div class="kpi__label">M.S. CGPA / 4.0</div>
-</div>
-<div class="kpi">
-<div class="kpi__value">4th</div>
-<div class="kpi__label">Fetch.ai hackathon</div>
-</div>
-<div class="kpi">
-<div class="kpi__value">AI/ML</div>
-<div class="kpi__label">Focus</div>
-</div>
-</div>
-<div class="divider"></div>
-<div class="stack">
-<p class="muted">Software engineering internship experience in OCR and computer vision, with hands-on work in GPU-accelerated machine learning.</p>
-<div class="mini-actions">
-<button class="btn btn--ghost btn--sm" data-copy="poojithchowdary5500@gmail.com" id="copyEmail" type="button">
-                Copy email
-              </button>
-<a class="btn btn--ghost btn--sm" download="" href="assets/Poojith_Chowdary_Resume.pdf?v=2">Download resume</a>
-</div>
-</div>
-</aside>
-</div>
-</section>
-<section class="section" id="about">
-<div class="container">
-<header class="section__header">
-<h2>About</h2>
-<p class="muted">Graduate computer science student with software engineering experience in AI/ML, computer vision and full-stack development.</p>
-</header>
-<div class="grid-2">
-<article class="card" data-reveal="" style="--reveal-delay:0ms"><h3 class="card__title">Summary</h3><p>I’m pursuing an <strong>M.S. in Computer Science</strong> at California State University, Chico. I previously worked as a Software Engineer Intern at Cantellat Software Pvt Ltd, leading an OCR project to extract information from ID cards.</p><p class="muted">My recent work spans semi-supervised learning for concrete crack detection, real-time weld inspection, multi-agent procurement automation and multimodal emotion recognition.</p></article>
-<article class="card" data-reveal="" style="--reveal-delay:90ms"><h3 class="card__title">What I work with</h3><ul class="list"><li><strong>AI/ML:</strong> CNNs, ResNet50, semi-supervised and multimodal learning</li><li><strong>Computer vision:</strong> OpenCV, YOLO, Tesseract OCR</li><li><strong>Model optimization:</strong> FP16, XLA, NVIDIA A100 and Jetson</li><li><strong>Engineering:</strong> Python, JavaScript, Java, SQL and full-stack development</li></ul></article>
-</div>
-</div>
-</section>
-<section class="section" id="experience"><div class="container"><header class="section__header"><h2>Experience</h2><p class="muted">Professional experience and leadership.</p></header><div class="timeline"><article class="card timeline__item experience-card" data-reveal="" style="--reveal-delay:0ms"><div class="timeline__meta"><span class="badge">Mar 2025 – May 2025</span><span class="muted">Hyderabad, India</span></div><h3 class="timeline__title">Software Engineer Intern</h3><p class="experience__company">Cantellat Software Pvt Ltd</p><ul class="list"><li>Led an OCR and machine learning fundamentals project using OpenCV and Tesseract.</li><li>Extracted structured information from ID cards, including names, dates of birth and card numbers.</li></ul><ul aria-label="Tech stack" class="tags"><li>OpenCV</li><li>Tesseract OCR</li><li>Computer Vision</li><li>Machine Learning</li></ul></article><article class="card timeline__item" data-reveal="" style="--reveal-delay:90ms"><div class="timeline__meta"><span class="badge">Aug 2023 – Jun 2025</span><span class="muted">VNRVJIET</span></div><h3 class="timeline__title">Event Management</h3><p class="experience__company">Krithomedh</p><p class="muted">Leadership experience in event management.</p></article></div></div></section><section class="section" id="education">
-<div class="container">
-<header class="section__header">
-<h2>Education</h2>
-<p class="muted">Academic journey and coursework focus.</p>
-</header>
-<div class="timeline">
-<article class="card timeline__item" data-reveal="" style="--reveal-delay:0ms">
-<div class="timeline__meta">
-<span class="badge">Aug 2025 – Present</span>
-<span class="muted">California State University, Chico</span>
-</div>
-<h3 class="timeline__title">M.S. • Computer Science</h3>
-<p class="muted">CGPA: <strong>3.91/4.0</strong></p>
-</article>
-<article class="card timeline__item" data-reveal="" style="--reveal-delay:90ms">
-<div class="timeline__meta">
-<span class="badge">Nov 2021 – May 2025</span>
-<span class="muted">VNR Vignana Jyothi Institute of Engineering and Technology</span>
-</div>
-<h3 class="timeline__title">B.Tech • CSE (Artificial Intelligence &amp; Machine Learning)</h3>
-<p class="muted">CGPA: <strong>7.12/10</strong></p>
-</article>
-</div>
-</div>
-</section>
-<section class="section" id="projects">
-<div class="container">
-<header class="section__header">
-<h2>Projects</h2>
-<p class="muted">Selected work — click through for code.</p>
-</header>
-<div class="cards-3">
-<article class="card project" data-reveal="" style="--reveal-delay:0ms">
-<div class="project__top">
-<h3 class="project__title">Concrete Crack Detection (Semi-Supervised ResNet50)</h3>
-<a aria-label="Open GitHub repository" class="icon-link" href="https://github.com/Poojith-Chowdary/Concrete-Crack-Detection" rel="noreferrer" target="_blank">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M12 .297C5.37 .297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z" fill="currentColor"></path></svg>
-</a>
-</div><p class="project__date muted">Feb 2026 – Mar 2026</p>
-<p class="muted">A three-phase ResNet50 pipeline trained on 40,000 concrete crack images with 10% labeled data: warm-up, pseudo-labeling at ≥0.90 confidence, and fine-tuning.</p>
-<ul aria-label="Tech stack" class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>ResNet50</li><li>NVIDIA A100</li></ul>
-<p class="project__note"><strong>0.9716 AUC-ROC · 0.9696 PR-AUC · 95.2% recall</strong> on 4,000 held-out images. Optimized with FP16 mixed precision, XLA JIT and threaded tf.data.</p>
-</article>
-<article class="card project" data-reveal="" style="--reveal-delay:90ms">
-<div class="project__top">
-<h3 class="project__title">Real-Time WAAM Weld Inspection Pipeline</h3>
-<a aria-label="Open GitHub repository" class="icon-link" href="https://github.com/Poojith-Chowdary/Real-Time-WAAM-Inspection" rel="noreferrer" target="_blank">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M12 .297C5.37 .297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z" fill="currentColor"></path></svg>
-</a>
-</div><p class="project__date muted">Mar 2026 – Present</p>
-<p class="muted">Contact-aware weld pool segmentation combines OpenCV with a GPU-batched YOLO classifier, using ROI locking and smoothing to isolate the weld pool rather than the brighter arc.</p>
-<ul aria-label="Tech stack" class="tags"><li>Python</li><li>OpenCV</li><li>YOLO</li><li>pandas</li><li>A100</li><li>Jetson</li></ul>
-<p class="project__note"><strong>25 FPS</strong> on NVIDIA A100 and Jetson.</p>
-</article>
-<article class="card project" data-reveal="" style="--reveal-delay:180ms">
-<div class="project__top">
-<h3 class="project__title">Procurement Management System using uAgents</h3>
-<a aria-label="Open GitHub repository" class="icon-link" href="https://github.com/Poojith-Chowdary/Fetch.ai" rel="noreferrer" target="_blank">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M12 .297C5.37 .297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z" fill="currentColor"></path></svg>
-</a>
-</div><p class="project__date muted">Jul 2024 – Aug 2024</p>
-<p class="muted">Multi-agent procurement automation using uAgents for supplier selection, quality checks, transport logistics and order confirmations.</p>
-<ul aria-label="Tech stack" class="tags"><li>Python</li><li>Flask</li><li>React</li><li>uAgents</li></ul>
-<p class="project__note"><strong>4th of 20 teams</strong> — Fetch.ai hackathon, IIT Guwahati.</p>
-</article>
-<article class="card project" data-reveal="" style="--reveal-delay:270ms">
-<div class="project__top">
-<h3 class="project__title">Emotion‑Based Music Recommendation System</h3>
-<a aria-label="Open GitHub repository" class="icon-link" href="https://github.com/Poojith-Chowdary/Emotion-based-Music-Recommendation-System" rel="noreferrer" target="_blank">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M12 .297C5.37 .297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z" fill="currentColor"></path></svg>
-</a>
-</div><p class="project__date muted">Started Feb 2024</p>
-<p class="muted">Multimodal emotion recognition using an MFCC speech CNN and a facial CNN, fused with a Random Forest. A Streamlit app recommends music based on the predicted emotion.</p>
-<ul aria-label="Tech stack" class="tags"><li>Python</li><li>CNN</li><li>Keras</li><li>Librosa</li><li>Streamlit</li><li>Random Forest</li></ul>
-<p class="project__note"><strong>96.91% speech validation accuracy</strong> (RAVDESS) and <strong>86.08% facial model accuracy</strong> (AffectNet + FER2013).</p>
-</article>
-</div>
-</div>
-</section>
-<section class="section" id="skills">
-<div class="container">
-<header class="section__header">
-<h2>Skills</h2>
-<p class="muted">A quick view of tools &amp; technologies.</p>
-</header>
-<div class="grid-3"><article class="card" data-reveal="" style="--reveal-delay:0ms"><h3 class="card__title">Programming</h3><div class="pillbox"><span class="pilltag">Python</span><span class="pilltag">C++</span><span class="pilltag">C</span><span class="pilltag">Java</span><span class="pilltag">SQL</span><span class="pilltag">JavaScript</span><span class="pilltag">HTML</span><span class="pilltag">CSS</span></div></article><article class="card" data-reveal="" style="--reveal-delay:90ms"><h3 class="card__title">Machine Learning &amp; AI</h3><div class="pillbox"><span class="pilltag">Computer Vision</span><span class="pilltag">OpenCV</span><span class="pilltag">YOLO</span><span class="pilltag">OCR / Tesseract</span><span class="pilltag">TensorFlow</span><span class="pilltag">Keras</span><span class="pilltag">CNNs</span><span class="pilltag">ResNet50</span><span class="pilltag">Semi-Supervised Learning</span><span class="pilltag">Multimodal Learning</span></div></article><article class="card" data-reveal="" style="--reveal-delay:180ms"><h3 class="card__title">Optimization &amp; Deployment</h3><div class="pillbox"><span class="pilltag">FP16</span><span class="pilltag">XLA</span><span class="pilltag">NVIDIA A100</span><span class="pilltag">Jetson</span><span class="pilltag">MFCC</span><span class="pilltag">Librosa</span></div></article><article class="card" data-reveal="" style="--reveal-delay:0ms"><h3 class="card__title">Data &amp; Visualization</h3><div class="pillbox"><span class="pilltag">NumPy</span><span class="pilltag">pandas</span><span class="pilltag">scikit-learn</span><span class="pilltag">Matplotlib</span><span class="pilltag">Seaborn</span></div></article><article class="card" data-reveal="" style="--reveal-delay:90ms"><h3 class="card__title">Web &amp; Databases</h3><div class="pillbox"><span class="pilltag">Streamlit</span><span class="pilltag">Flask</span><span class="pilltag">React</span><span class="pilltag">Express.js</span><span class="pilltag">MongoDB</span><span class="pilltag">PostgreSQL</span></div></article><article class="card" data-reveal="" style="--reveal-delay:180ms"><h3 class="card__title">Tools &amp; Platforms</h3><div class="pillbox"><span class="pilltag">Git / GitHub</span><span class="pilltag">Azure</span><span class="pilltag">Postman</span><span class="pilltag">VS Code</span><span class="pilltag">Jupyter</span><span class="pilltag">Colab</span><span class="pilltag">Kaggle</span><span class="pilltag">Linux</span></div></article></div>
-<div class="grid-2 mt">
-<article class="card" data-reveal="" style="--reveal-delay:0ms">
-<h3 class="card__title">Languages</h3>
-<ul class="list">
-<li>English (Proficient)</li>
-<li>Telugu (Native)</li>
-<li>Hindi (Proficient)</li>
-</ul>
-</article>
-<article class="card" data-reveal="" style="--reveal-delay:90ms">
-<h3 class="card__title">Interests</h3>
-<div aria-label="Interests" class="pillbox">
-<span class="pilltag">Coding</span>
-<span class="pilltag">Sports</span>
-<span class="pilltag">Gaming</span>
-<span class="pilltag">Motorsports</span>
-</div>
-</article>
-</div>
-</div>
-</section>
-<section class="section" id="certifications">
-<div class="container">
-<header class="section__header">
-<h2>Certifications</h2>
-<p class="muted">Professional learning and development.</p>
-</header>
-<div class="grid-3"><article class="card link-card" data-reveal=""><div aria-hidden="true" class="link-card__icon">✓</div><div><h3 class="card__title">Supervised Machine Learning: Regression and Classification</h3><p class="muted">DeepLearning.AI</p></div></article></div>
-</div>
-</section>
-<section class="section" id="contact">
-<div class="container">
-<header class="section__header">
-<h2>Contact</h2>
-<p class="muted">Let’s connect — email is best.</p>
-</header>
-<div class="grid-2">
-<article class="card" data-reveal="" style="--reveal-delay:0ms">
-<h3 class="card__title">Details</h3>
-<div class="contact-list">
-<a class="contact-item" href="mailto:poojithchowdary5500@gmail.com">
-<span class="contact-item__label">Email</span>
-<span class="contact-item__value">poojithchowdary5500@gmail.com</span>
-</a>
-<a class="contact-item" href="tel:+13473178454">
-<span class="contact-item__label">Phone</span>
-<span class="contact-item__value">+1 347 317 8454</span>
-</a>
-<a class="contact-item" href="https://www.linkedin.com/in/manne-poojith-chowdary-a99440234/" rel="noreferrer" target="_blank">
-<span class="contact-item__label">LinkedIn</span>
-<span class="contact-item__value">manne-poojith-chowdary</span>
-</a>
-<a class="contact-item" href="https://github.com/Poojith-Chowdary" rel="noreferrer" target="_blank">
-<span class="contact-item__label">GitHub</span>
-<span class="contact-item__value">Poojith-Chowdary</span>
-</a>
-</div>
-<div class="divider"></div>
-<div class="mini-actions">
-<button class="btn btn--primary" id="copyAll" type="button">
-                Copy contact info
-              </button>
-<a class="btn" download="" href="assets/Poojith_Chowdary_Resume.pdf?v=2">Resume PDF</a>
-</div>
 
-</article>
-<article class="card" data-reveal="" style="--reveal-delay:90ms">
-<h3 class="card__title">One‑liner</h3>
-<p class="muted">I build AI/ML systems and deployable software with a focus on practical computer vision and engineering problems.</p>
-<div class="divider"></div>
-<h3 class="card__title">Availability</h3>
-<p class="muted">Open to internships, part-time roles and research projects in AI/ML, computer vision and full-stack development.</p>
-<a class="btn btn--ghost mt" href="#projects">See projects</a>
-</article>
-</div>
-</div>
+<!-- HERO -->
+<section class="hero wrap" aria-labelledby="heroTitle">
+  <div class="hero__main">
+    <h1 id="heroTitle" class="hero__title">Poojith Chowdary Manne</h1>
+    <p class="hero__lede">Graduate student in computer science at Chico State. I build machine learning and computer vision systems, and I have worked as a software engineer on web products and cloud deployments.</p>
+
+    <div class="lens" role="group" aria-labelledby="lensLabel">
+      <p class="lens__label" id="lensLabel">Show the work that is about</p>
+      <div class="lens__buttons">
+        <button class="lens__btn" type="button" data-lens-value="all" aria-pressed="true">Everything</button>
+        <button class="lens__btn" type="button" data-lens-value="ml" aria-pressed="false">Machine learning</button>
+        <button class="lens__btn" type="button" data-lens-value="cv" aria-pressed="false">Computer vision</button>
+        <button class="lens__btn" type="button" data-lens-value="eng" aria-pressed="false">Software engineering</button>
+      </div>
+      <p class="lens__status" id="filterStatus" role="status" aria-live="polite">Showing all experience and projects.</p>
+    </div>
+  </div>
+
+  <dl class="now">
+    <div class="now__row">
+      <dt>Studying</dt>
+      <dd>M.S. in Computer Science, California State University, Chico. CGPA 3.91/4.0.</dd>
+    </div>
+    <div class="now__row">
+      <dt>Building</dt>
+      <dd>A real-time weld inspection pipeline that runs at 25 FPS, using OpenCV and YOLO.</dd>
+    </div>
+    <div class="now__row">
+      <dt>Looking for</dt>
+      <dd>Internships, part-time roles and research in machine learning, computer vision and full-stack development.</dd>
+    </div>
+    <div class="now__row now__row--links">
+      <dt>Find me</dt>
+      <dd>
+        <a class="textlink" href="https://github.com/Poojith-Chowdary" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="textlink" href="https://www.linkedin.com/in/manne-poojith-chowdary-a99440234/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="textlink" href="mailto:poojithchowdary5500@gmail.com">Email</a>
+      </dd>
+    </div>
+  </dl>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section wrap" id="experience" aria-labelledby="experienceTitle">
+  <header class="section__head">
+    <h2 id="experienceTitle">Experience</h2>
+    <p class="section__note">Select a role to read what I did.</p>
+  </header>
+  <div class="section__body">
+
+    <details class="role" data-lens="eng" data-skills="javascript vite threejs mui express mongodb postgresql supabase postman">
+      <summary>
+        <span class="role__when">Feb 2024 – Jan 2026</span>
+        <span class="role__what"><strong>Frontend Developer Intern</strong>, Centella Scientific</span>
+        <span class="role__where">Hyderabad, India</span>
+      </summary>
+      <div class="role__detail">
+        <ul class="plain">
+          <li>Built the user interface for SciCom, a drug-discovery design product, in collaboration with design experts, using Vite.js, Three.js and Material UI.</li>
+          <li>Worked across the stack with Express.js, MongoDB, Supabase and PostgreSQL, and used Postman during development.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="role" data-lens="eng" data-skills="sql sql-server iis azure azure-devops">
+      <summary>
+        <span class="role__when">Mar 2025 – May 2025</span>
+        <span class="role__what"><strong>SDE-1 Intern</strong>, Qapita</span>
+        <span class="role__where">Hyderabad, India</span>
+      </summary>
+      <div class="role__detail">
+        <ul class="plain">
+          <li>Set up and hosted 3 enterprise applications (UPSI, MyInsider and MyESOPs) on Windows using IIS and SQL Server.</li>
+          <li>Configured a 2-tier architecture and deployed the applications to Azure virtual machines with secure networking, working with Azure and Azure DevOps Server.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="role" data-lens="cv ml" data-skills="python opencv tesseract computer-vision">
+      <summary>
+        <span class="role__when">Jun 2023</span>
+        <span class="role__what"><strong>Software Engineer Intern</strong>, Cantellat Software Pvt Ltd</span>
+        <span class="role__where">Hyderabad, India</span>
+      </summary>
+      <div class="role__detail">
+        <ul class="plain">
+          <li>Led a project applying OCR and introductory machine learning to ID documents, using OpenCV, Tesseract and Python imaging libraries.</li>
+          <li>Optimized text extraction for key fields (name, date of birth and card number) on ID cards, including PAN cards.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="role" data-static>
+      <summary>
+        <span class="role__when">Aug 2023 – Jun 2025</span>
+        <span class="role__what"><strong>Event Management</strong>, Krithomedh</span>
+        <span class="role__where">VNRVJIET</span>
+      </summary>
+      <div class="role__detail">
+        <p>Leadership role in the event management team at my undergraduate institution.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section wrap" id="projects" aria-labelledby="projectsTitle">
+  <header class="section__head">
+    <h2 id="projectsTitle">Projects</h2>
+    <p class="section__note">Each project has a short write-up and a link to the code.</p>
+  </header>
+  <div class="section__body projects">
+
+    <article class="project" data-lens="ml cv" data-skills="python tensorflow keras resnet50 cnn semi-supervised computer-vision fp16 xla a100 sklearn seaborn">
+      <div class="project__head">
+        <h3>Concrete crack detection with semi-supervised ResNet50</h3>
+        <p class="project__date">Feb 2026 – Mar 2026</p>
+      </div>
+      <p class="project__result"><span class="figure">0.9716</span> AUC-ROC on 4,000 held-out images, with only 10% of the training labels.</p>
+      <p>A three-phase pipeline: warm up on the labeled subset, pseudo-label the rest at 0.90 confidence or higher, then fine-tune.</p>
+      <ul class="tags" aria-label="Technologies"><li>Python</li><li>TensorFlow</li><li>ResNet50</li><li>NVIDIA A100</li></ul>
+      <div class="project__actions">
+        <button class="btn" type="button" data-open="d-crack">Read details</button>
+        <a class="textlink" href="https://github.com/Poojith-Chowdary/Concrete-Crack-Detection" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+      </div>
+    </article>
+
+    <article class="project" data-lens="cv ml" data-skills="python opencv yolo pandas numpy matplotlib computer-vision a100 jetson">
+      <div class="project__head">
+        <h3>Real-time weld inspection for wire arc additive manufacturing</h3>
+        <p class="project__date">Mar 2026 – Present</p>
+      </div>
+      <p class="project__result"><span class="figure">25 FPS</span> on both an NVIDIA A100 and a Jetson.</p>
+      <p>Segments the weld pool instead of the brighter arc, and combines OpenCV with a GPU-batched YOLO classifier.</p>
+      <ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>YOLO</li><li>Jetson</li></ul>
+      <div class="project__actions">
+        <button class="btn" type="button" data-open="d-waam">Read details</button>
+        <a class="textlink" href="https://github.com/Poojith-Chowdary/Real-Time-WAAM-Inspection" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+      </div>
+    </article>
+
+    <article class="project" data-lens="eng ml" data-skills="python flask react javascript uagents">
+      <div class="project__head">
+        <h3>Procurement management with multiple agents</h3>
+        <p class="project__date">Jul 2024 – Aug 2024</p>
+      </div>
+      <p class="project__result"><span class="figure">4th of 20</span> teams at the Fetch.ai hackathon, IIT Guwahati.</p>
+      <p>Software agents that automate supplier selection, quality checks, transport logistics and order confirmation.</p>
+      <ul class="tags" aria-label="Technologies"><li>Python</li><li>uAgents</li><li>Flask</li><li>React</li></ul>
+      <div class="project__actions">
+        <button class="btn" type="button" data-open="d-agents">Read details</button>
+        <a class="textlink" href="https://github.com/Poojith-Chowdary/Fetch.ai" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+      </div>
+    </article>
+
+    <article class="project" data-lens="ml cv" data-skills="python cnn keras librosa multimodal random-forest sklearn streamlit">
+      <div class="project__head">
+        <h3>Emotion-based music recommendation</h3>
+        <p class="project__date">Started Feb 2024</p>
+      </div>
+      <p class="project__result"><span class="figure">96.91%</span> validation accuracy on speech emotion (RAVDESS).</p>
+      <p>Recognizes emotion from voice and face, combines the two models, and recommends music to match.</p>
+      <ul class="tags" aria-label="Technologies"><li>Python</li><li>Keras</li><li>Librosa</li><li>Streamlit</li></ul>
+      <div class="project__actions">
+        <button class="btn" type="button" data-open="d-music">Read details</button>
+        <a class="textlink" href="https://github.com/Poojith-Chowdary/Emotion-based-Music-Recommendation-System" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section wrap" id="skills" aria-labelledby="skillsTitle">
+  <header class="section__head">
+    <h2 id="skillsTitle">Skills</h2>
+    <p class="section__note">Select a skill to highlight the roles and projects where I used it. The number is how many. Dashed skills are not tied to a listed project.</p>
+  </header>
+  <div class="section__body skills">
+    <div class="skillrow"><h3>Languages</h3><div class="pills">
+      <button class="pill" type="button" data-skill="python">Python</button>
+      <button class="pill" type="button" data-skill="cpp">C++</button>
+      <button class="pill" type="button" data-skill="c">C</button>
+      <button class="pill" type="button" data-skill="java">Java</button>
+      <button class="pill" type="button" data-skill="sql">SQL</button>
+      <button class="pill" type="button" data-skill="javascript">JavaScript</button>
+      <button class="pill" type="button" data-skill="html">HTML</button>
+      <button class="pill" type="button" data-skill="css">CSS</button>
+    </div></div>
+    <div class="skillrow"><h3>Machine learning</h3><div class="pills">
+      <button class="pill" type="button" data-skill="computer-vision">Computer vision</button>
+      <button class="pill" type="button" data-skill="opencv">OpenCV</button>
+      <button class="pill" type="button" data-skill="yolo">YOLO</button>
+      <button class="pill" type="button" data-skill="tesseract">OCR with Tesseract</button>
+      <button class="pill" type="button" data-skill="tensorflow">TensorFlow</button>
+      <button class="pill" type="button" data-skill="keras">Keras</button>
+      <button class="pill" type="button" data-skill="cnn">CNNs</button>
+      <button class="pill" type="button" data-skill="resnet50">ResNet50</button>
+      <button class="pill" type="button" data-skill="semi-supervised">Semi-supervised learning</button>
+      <button class="pill" type="button" data-skill="multimodal">Multimodal learning</button>
+      <button class="pill" type="button" data-skill="random-forest">Random forests</button>
+      <button class="pill" type="button" data-skill="librosa">Audio features (MFCC, Librosa)</button>
+      <button class="pill" type="button" data-skill="uagents">uAgents</button>
+    </div></div>
+    <div class="skillrow"><h3>Optimization and hardware</h3><div class="pills">
+      <button class="pill" type="button" data-skill="fp16">FP16 mixed precision</button>
+      <button class="pill" type="button" data-skill="xla">XLA</button>
+      <button class="pill" type="button" data-skill="a100">NVIDIA A100</button>
+      <button class="pill" type="button" data-skill="jetson">Jetson</button>
+    </div></div>
+    <div class="skillrow"><h3>Data</h3><div class="pills">
+      <button class="pill" type="button" data-skill="numpy">NumPy</button>
+      <button class="pill" type="button" data-skill="pandas">pandas</button>
+      <button class="pill" type="button" data-skill="sklearn">scikit-learn</button>
+      <button class="pill" type="button" data-skill="matplotlib">Matplotlib</button>
+      <button class="pill" type="button" data-skill="seaborn">Seaborn</button>
+    </div></div>
+    <div class="skillrow"><h3>Web and backend</h3><div class="pills">
+      <button class="pill" type="button" data-skill="react">React</button>
+      <button class="pill" type="button" data-skill="vite">Vite.js</button>
+      <button class="pill" type="button" data-skill="threejs">Three.js</button>
+      <button class="pill" type="button" data-skill="mui">Material UI</button>
+      <button class="pill" type="button" data-skill="flask">Flask</button>
+      <button class="pill" type="button" data-skill="express">Express.js</button>
+      <button class="pill" type="button" data-skill="streamlit">Streamlit</button>
+    </div></div>
+    <div class="skillrow"><h3>Databases and cloud</h3><div class="pills">
+      <button class="pill" type="button" data-skill="mongodb">MongoDB</button>
+      <button class="pill" type="button" data-skill="postgresql">PostgreSQL</button>
+      <button class="pill" type="button" data-skill="supabase">Supabase</button>
+      <button class="pill" type="button" data-skill="sql-server">SQL Server</button>
+      <button class="pill" type="button" data-skill="azure">Azure</button>
+      <button class="pill" type="button" data-skill="azure-devops">Azure DevOps</button>
+      <button class="pill" type="button" data-skill="iis">IIS</button>
+    </div></div>
+    <div class="skillrow"><h3>Tools</h3><div class="pills">
+      <button class="pill" type="button" data-skill="git">Git and GitHub</button>
+      <button class="pill" type="button" data-skill="postman">Postman</button>
+      <button class="pill" type="button" data-skill="vscode">VS Code</button>
+      <button class="pill" type="button" data-skill="jupyter">Jupyter</button>
+      <button class="pill" type="button" data-skill="colab">Google Colab</button>
+      <button class="pill" type="button" data-skill="kaggle">Kaggle</button>
+      <button class="pill" type="button" data-skill="linux">Linux</button>
+    </div></div>
+    <div class="skillrow"><h3>Spoken languages</h3><div class="pills">
+      <span class="pill is-static">English (proficient)</span>
+      <span class="pill is-static">Hindi (proficient)</span>
+      <span class="pill is-static">Telugu (native)</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section wrap" id="education" aria-labelledby="educationTitle">
+  <header class="section__head">
+    <h2 id="educationTitle">Education</h2>
+  </header>
+  <div class="section__body">
+    <div class="edu">
+      <p class="role__when">Aug 2025 – Present</p>
+      <div>
+        <p><strong>M.S. in Computer Science</strong>, California State University, Chico</p>
+        <p class="muted">CGPA 3.91/4.0</p>
+      </div>
+    </div>
+    <div class="edu">
+      <p class="role__when">Nov 2021 – May 2025</p>
+      <div>
+        <p><strong>B.Tech in Computer Science and Engineering (AI and ML)</strong>, VNR Vignana Jyothi Institute of Engineering and Technology</p>
+        <p class="muted">CGPA 7.12/10</p>
+      </div>
+    </div>
+    <div class="edu">
+      <p class="role__when">Certification</p>
+      <div>
+        <p><strong>Supervised Machine Learning: Regression and Classification</strong>, DeepLearning.AI</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section wrap" id="contact" aria-labelledby="contactTitle">
+  <header class="section__head">
+    <h2 id="contactTitle">Contact</h2>
+  </header>
+  <div class="section__body">
+    <p class="contact__lede">Email is the fastest way to reach me. I am open to internships, part-time roles and research projects in machine learning, computer vision and full-stack development.</p>
+    <ul class="contact">
+      <li>
+        <span class="contact__label">Email</span>
+        <a href="mailto:poojithchowdary5500@gmail.com">poojithchowdary5500@gmail.com</a>
+        <button class="btn btn--small" type="button" id="copyEmail" data-copy="poojithchowdary5500@gmail.com">Copy</button>
+      </li>
+      <li>
+        <span class="contact__label">LinkedIn</span>
+        <a href="https://www.linkedin.com/in/manne-poojith-chowdary-a99440234/" target="_blank" rel="noreferrer">linkedin.com/in/manne-poojith-chowdary</a>
+      </li>
+      <li>
+        <span class="contact__label">GitHub</span>
+        <a href="https://github.com/Poojith-Chowdary" target="_blank" rel="noreferrer">github.com/Poojith-Chowdary</a>
+      </li>
+      <li>
+        <span class="contact__label">Phone</span>
+        <a href="tel:+13473178454">+1 347 317 8454</a>
+      </li>
+      <li>
+        <span class="contact__label">Resume</span>
+        <a href="assets/Poojith_Chowdary_Resume.pdf?v=3" download>Download the PDF</a>
+      </li>
+    </ul>
+  </div>
 </section>
 
 </main>
+
 <footer class="footer">
-<div class="container footer__inner">
-<p class="muted">© <span id="year">2026</span> Poojith Chowdary Manne</p>
-<div class="footer__links"><a class="btn btn--ghost btn--sm" href="#top">Back to top</a>
-<a aria-label="GitHub" class="icon-link" href="https://github.com/Poojith-Chowdary" rel="noreferrer" target="_blank">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M12 .297C5.37 .297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.81 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 6.003 0c2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.1.81 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.595 24 12.297 24 5.67 18.627.297 12 .297Z" fill="currentColor"></path></svg>
-</a>
-<a aria-label="LinkedIn" class="icon-link" href="https://www.linkedin.com/in/manne-poojith-chowdary-a99440234/" rel="noreferrer" target="_blank">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20">
-<path d="M4 4h4v16H4zM6 2.75A2.25 2.25 0 1 1 6 7.25 2.25 2.25 0 0 1 6 2.75zM10 8h4v2.2c.6-1.1 1.8-2.2 4-2.2 3.3 0 6 2.2 6 7v7h-4v-6.4c0-2.4-.9-4-2.9-4-1.6 0-2.5 1.1-2.9 2.1-.1.3-.2.8-.2 1.3V22h-4z" fill="currentColor"></path>
-</svg>
-</a>
-<a aria-label="Email" class="icon-link" href="mailto:poojithchowdary5500@gmail.com">
-<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20">
-<path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
-<path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
-</svg>
-</a>
-</div>
-</div>
+  <div class="wrap footer__inner">
+    <p class="muted">© <span id="year">2026</span> Poojith Chowdary Manne</p>
+    <a class="textlink" href="#top">Back to top</a>
+  </div>
 </footer>
+
+<!-- Active filter, visible while scrolling -->
+<div class="filterchip" id="filterChip" hidden>
+  <span id="filterChipText"></span>
+  <button type="button" id="filterClear" class="filterchip__clear">Clear</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Project detail dialog -->
+<dialog class="dialog" id="projectDialog" aria-labelledby="dialogTitle">
+  <div class="dialog__bar">
+    <h2 class="dialog__title" id="dialogTitle"></h2>
+    <button class="btn btn--small" type="button" id="dialogClose">Close</button>
+  </div>
+  <div class="dialog__body" id="dialogBody"></div>
+</dialog>
+
+<template id="d-crack" data-title="Concrete crack detection with semi-supervised ResNet50">
+  <h3>The problem</h3>
+  <p>Labeling thousands of concrete images by hand is slow. The goal was to detect cracks accurately while using labels for only 10% of the training images.</p>
+  <h3>The approach</h3>
+  <ol>
+    <li><strong>Warm-up.</strong> Train a ResNet50 classifier on the 3,200 labeled images.</li>
+    <li><strong>Pseudo-labeling.</strong> Predict on the 28,800 unlabeled images and keep only predictions at 0.90 confidence or higher.</li>
+    <li><strong>Fine-tuning.</strong> Retrain, fine-tuning the last 50 layers, on the labeled and pseudo-labeled data together.</li>
+  </ol>
+  <h3>Results on 4,000 held-out images</h3>
+  <p><strong>0.9716</strong> AUC-ROC, <strong>0.9696</strong> PR-AUC and <strong>95.2%</strong> recall. Recall matters most for defect detection, because a missed crack costs more than a false alarm.</p>
+  <table class="matrix">
+    <caption>Confusion matrix on the held-out set</caption>
+    <thead><tr><th></th><th scope="col">Predicted no crack</th><th scope="col">Predicted crack</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">No crack</th><td>1,881</td><td>119</td></tr>
+      <tr><th scope="row">Crack</th><td>96</td><td>1,904</td></tr>
+    </tbody>
+  </table>
+  <h3>Engineering</h3>
+  <p>Trained on an NVIDIA A100 with FP16 mixed precision, XLA JIT compilation and a threaded tf.data input pipeline. Fixing FP16 underflow was the main debugging task.</p>
+</template>
+
+<template id="d-waam" data-title="Real-time weld inspection for wire arc additive manufacturing">
+  <h3>The problem</h3>
+  <p>In wire arc additive manufacturing (WAAM), the arc is far brighter than the weld pool, so naive image processing tracks the arc rather than the metal that matters for quality.</p>
+  <h3>The approach</h3>
+  <ul>
+    <li>Finds the contact between the wire and the pool, and segments the weld pool instead of the arc.</li>
+    <li>Combines classical OpenCV processing with a YOLO classifier that runs in GPU batches.</li>
+    <li>Uses region-of-interest locking and probability smoothing to keep predictions stable between frames.</li>
+  </ul>
+  <h3>Result</h3>
+  <p>The pipeline runs at <strong>25 FPS</strong> on both an NVIDIA A100 and a Jetson.</p>
+</template>
+
+<template id="d-agents" data-title="Procurement management with multiple agents">
+  <h3>The problem</h3>
+  <p>Procurement involves several handoffs: choosing a supplier, checking quality, arranging transport and confirming the order.</p>
+  <h3>The approach</h3>
+  <p>Each step is handled by its own software agent built with the uAgents framework, with a Flask backend and a React interface in front.</p>
+  <h3>Result</h3>
+  <p>Our team placed <strong>4th out of 20 teams</strong> at the Fetch.ai hackathon at IIT Guwahati.</p>
+</template>
+
+<template id="d-music" data-title="Emotion-based music recommendation">
+  <h3>The problem</h3>
+  <p>People express emotion through both voice and face. Using only one signal misses information, so this project uses both.</p>
+  <h3>The approach</h3>
+  <ul>
+    <li>A speech model uses MFCC features extracted with Librosa and a CNN, trained on RAVDESS.</li>
+    <li>A facial model is a CNN trained on AffectNet and FER2013.</li>
+    <li>A random forest combines the two predictions.</li>
+    <li>A Streamlit app picks tracks from a dataset of about 900 songs tagged by emotion.</li>
+  </ul>
+  <h3>Results</h3>
+  <p><strong>96.91%</strong> validation accuracy for the speech model and <strong>86.08%</strong> for the facial model.</p>
+</template>
+
 </body>
 </html>
